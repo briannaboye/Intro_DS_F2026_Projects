@@ -1,3 +1,19 @@
+Project 2
+Title: Hollywoods Most Profitable Stories
+Project Description: This project studies the dataset of  popular movies from 2007 to 2012 and studies what genre or what year movies make the most. This was gathered from Kaggle - Hollywoods Most Profitable Stories.  The research question studied for this dataset was "Can lower-grossing movies achieve higher gross-to-budget ratios than some big earners?"
+Dataset Information:
+  Name: Hollywoods Most Profitable Stories
+  Source: Kaggle https://www.kaggle.com/datasets/brendan45774/hollywood-most-profitable-stories?select=HollywoodsMostProfitableStories.csv
+  Download Date: N/A
+  Dataset Description: Movies are one of the biggest industry in the world. In this dataset there are over 74 movies with the span from 2007 and 2012. People can take this data and see what genre or what year movies make the most.
+  Tools: Python, Pandas, Numpy, Jupyter Notebook, Matplotlib, Seaborn
+  Key Findings: Worldwide gross and profitability had a weak positive correlation (0.15), meaning higher earnings did not consistently translate to higher profitability. Worldwide earnings alone were not a reliable indicator of how well a movie performed relative to its budget
+
+
+
+
+
+Final Project
 Title: Chicago Under the Microscope
 Project Description: The purpose of this project is to analyze Chicago food inspection records to ultimately identify common food safety violations and understand how these violations differ across a variation of establishment types.
 Dataset Information:
